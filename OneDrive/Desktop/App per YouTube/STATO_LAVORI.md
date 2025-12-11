@@ -1,0 +1,25 @@
+# Task: Create Telegram Digest Script
+
+- [x] Create `videos.json` with sample data <!-- id: 0 -->
+- [x] Create `.env.example` <!-- id: 1 -->
+- [x] Implement `digest_generator.py` <!-- id: 2 -->
+    - [x] Setup Environment & Imports <!-- id: 3 -->
+    - [x] Define LLM Interaction Logic usually Google Gemini <!-- id: 4 -->
+    - [x] Implement Parsing & Formatting <!-- id: 5 -->
+    - [x] Main Execution Loop <!-- id: 6 -->
+- [x] Verify script execution <!-- id: 7 -->
+- [x] Install missing dependencies (`google-generativeai`, `python-dotenv`) <!-- id: 8 -->
+- [x] implement YouTube Fetching <!-- id: 9 -->
+    - [x] Create `channels.json` configuration <!-- id: 10 -->
+    - [x] Install `feedparser` library <!-- id: 11 -->
+    - [x] Implement `fetch_videos` function in `digest_generator.py` <!-- id: 12 -->
+    - [x] Integrate fetching with main execution loop <!-- id: 13 -->
+- [ ] Automate Daily Execution <!-- id: 14 -->
+    - [x] Create `run_digest.bat` wrapper script <!-- id: 15 -->
+    - [x] Create automation setup command/script <!-- id: 16 -->
+    - [x] Verify scheduled task creation <!-- id: 17 -->
+- [-] Migrate to Cloud (GitHub Actions) <!-- id: 18 -->
+    - [x] Add Telegram Bot integration to script <!-- id: 19 -->
+    - [x] Create GitHub Workflow file <!-- id: 20 -->
+    - [x] Update documentation for Cloud Setup <!-- id: 21 -->
+    - [ ] Verify Telegram sending (fix 400 error) <!-- id: 22 -->
